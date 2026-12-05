@@ -9,7 +9,7 @@
 
 <br/>
 
-[LinkedIn](https://linkedin.com/in/hashmi-vardhan-kundrapu/) &nbsp; • &nbsp; [Email](mailto:hashmivardhan.k.29@gmail.com)
+[LinkedIn](https://linkedin.com/in/hashmi-vardhan-kundrapu/) &nbsp; • &nbsp; [Email](https://mail.google.com/mail/?view=cm&fs=1&to=hashmivardhan.k.29@gmail.com)
 
 </div>
 
