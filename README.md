@@ -58,6 +58,10 @@ I'm an M.Tech student in **Microelectronics and VLSI at IIT Hyderabad**, interes
       <td>Transistor-level design and power-delay analysis of reversible logic gates and RLFSR circuits using CMOS and PFAL in Cadence Virtuoso (180 nm).</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/Hashmi-Vardhan/Minimal-QPSK-Transceiver-RFSoC">Minimal-QPSK-Transceiver-RFSoC</a></td>
+      <td>RFSoC QPSK architecture, Zynq FPGA development, PYNQ and PetaLinux workflow, and Python-based BER simulation.</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/Hashmi-Vardhan/Low-Power-Adiabatic-Half-Adder">Low-Power-Adiabatic-Half-Adder</a></td>
       <td>Transistor-level design and comparative power-delay analysis of CMOS and adiabatic half adders using Cadence Virtuoso (180 nm).</td>
     </tr>
