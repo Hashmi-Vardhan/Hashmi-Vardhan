@@ -61,6 +61,10 @@ I'm an M.Tech student in **Microelectronics and VLSI at IIT Hyderabad**, interes
       <td><a href="https://github.com/Hashmi-Vardhan/Spectrum-Sorting-Robotic-Arm">Spectrum-Sorting-Robotic-Arm</a></td>
       <td>Automated color sorting robotic arm using Arduino UNO, TCS3200 color sensing and servo-based motion control.</td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/Hashmi-Vardhan/Low-Power-Adiabatic-Half-Adder">Low-Power-Adiabatic-Half-Adder</a></td>
+      <td>Transistor-level design and comparative power-delay analysis of CMOS and adiabatic half adders using Cadence Virtuoso (180 nm).</td>
+    </tr>
   </tbody>
 </table>
 
