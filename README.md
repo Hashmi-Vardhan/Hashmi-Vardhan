@@ -57,6 +57,10 @@ I'm an M.Tech student in **Microelectronics and VLSI at IIT Hyderabad**, interes
       <td><a href="https://github.com/Hashmi-Vardhan/AHB-to-APB-Bridge">AHB-to-APB-Bridge</a></td>
       <td>32-bit AMBA bus bridge enabling communication between AHB and APB interfaces.</td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/Hashmi-Vardhan/Spectrum-Sorting-Robotic-Arm">Spectrum-Sorting-Robotic-Arm</a></td>
+      <td>Automated color sorting robotic arm using Arduino UNO, TCS3200 color sensing and servo-based motion control.</td>
+    </tr>
   </tbody>
 </table>
 
